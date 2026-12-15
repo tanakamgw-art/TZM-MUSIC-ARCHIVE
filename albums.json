@@ -1,0 +1,1392 @@
+{
+  "2025": [
+    {
+      "album": "Thriller",
+      "artist": "Michael Jackson",
+      "year": 1982,
+      "rating": 9.5,
+      "topSong": "Billie Jean"
+    },
+    {
+      "album": "It Was Written",
+      "artist": "Nas",
+      "year": 1996,
+      "rating": 9.0,
+      "topSong": "If I Ruled The World"
+    },
+    {
+      "album": "KOD",
+      "artist": "J. Cole",
+      "year": 2018,
+      "rating": 9.0,
+      "topSong": "ATM"
+    },
+    {
+      "album": "Views",
+      "artist": "Drake",
+      "year": 2016,
+      "rating": 9.0,
+      "topSong": "Child's Play"
+    },
+    {
+      "album": "Son of Spergy",
+      "artist": "Daniel Ceasar",
+      "year": 2025,
+      "rating": 8.9,
+      "topSong": "Who Knows"
+    },
+    {
+      "album": "Beauty Behind The Madness",
+      "artist": "The Weeknd",
+      "year": 2015,
+      "rating": 8.7,
+      "topSong": "The Hills"
+    },
+    {
+      "album": "Diamond Life",
+      "artist": "Sade",
+      "year": 1984,
+      "rating": 8.7,
+      "topSong": "Smooth Operator"
+    },
+    {
+      "album": "ANTI (Deluxe)",
+      "artist": "Rihanna",
+      "year": 2016,
+      "rating": 8.7,
+      "topSong": "Higher"
+    },
+    {
+      "album": "Illmatic",
+      "artist": "Nas",
+      "year": 1994,
+      "rating": 8.7,
+      "topSong": "Memory Lane"
+    },
+    {
+      "album": "This Is How Tomorrow Moves",
+      "artist": "Beabadoobee",
+      "year": 2024,
+      "rating": 8.6,
+      "topSong": "Take A Bite"
+    },
+    {
+      "album": "The Black Album",
+      "artist": "JAY-Z",
+      "year": 2003,
+      "rating": 8.5,
+      "topSong": "Encore"
+    },
+    {
+      "album": "Hive Mind",
+      "artist": "The Internet",
+      "year": 2018,
+      "rating": 8.5,
+      "topSong": "Hold on"
+    },
+    {
+      "album": "4 Your Eyez Only",
+      "artist": "J. Cole",
+      "year": 2016,
+      "rating": 8.5,
+      "topSong": "She's Mine Pt.2"
+    },
+    {
+      "album": "Wet Leg",
+      "artist": "Wet Leg",
+      "year": 2022,
+      "rating": 8.3,
+      "topSong": "Being in Love"
+    },
+    {
+      "album": "Nectar",
+      "artist": "Joji",
+      "year": 2020,
+      "rating": 8.3,
+      "topSong": "Gimme Love"
+    },
+    {
+      "album": "Graduation",
+      "artist": "Kanye West",
+      "year": 2007,
+      "rating": 8.2,
+      "topSong": "Good Night"
+    },
+    {
+      "album": "The Melodic Blue (Deluxe)",
+      "artist": "Baby Keem",
+      "year": 2022,
+      "rating": 8.0,
+      "topSong": "Hooligan"
+    },
+    {
+      "album": "The Low End Theory",
+      "artist": "A Tribe Called Quest",
+      "year": 1991,
+      "rating": 8.0,
+      "topSong": "Verses from the Abstract"
+    },
+    {
+      "album": "The Boy Who Played Harp",
+      "artist": "Dave",
+      "year": 2025,
+      "rating": 8.0,
+      "topSong": "Raindance"
+    },
+    {
+      "album": "Melodrama",
+      "artist": "Lorde",
+      "year": 2017,
+      "rating": 8.0,
+      "topSong": "The Louvre"
+    },
+    {
+      "album": "Starboy",
+      "artist": "The Weeknd",
+      "year": 2016,
+      "rating": 8.0,
+      "topSong": "I Feel It Coming"
+    },
+    {
+      "album": "Let's Start Here.",
+      "artist": "Lil Yatchy",
+      "year": 2023,
+      "rating": 8.0,
+      "topSong": "Drive ME crazy!"
+    },
+    {
+      "album": "Javelin",
+      "artist": "Sufjan Stevens",
+      "year": 2023,
+      "rating": 8.0,
+      "topSong": "Shit Talk"
+    },
+    {
+      "album": "HARDSTONE PSYCHO",
+      "artist": "Don Toliver",
+      "year": 2024,
+      "rating": 8.0,
+      "topSong": "KRYPTONITE"
+    },
+    {
+      "album": "EVER SINCE SHEFFIELD",
+      "artist": "millkzy",
+      "year": 2024,
+      "rating": 8.0,
+      "topSong": "MYANNA'S PERSPECTIVE"
+    },
+    {
+      "album": "The Fall That Saved Us",
+      "artist": "Odeal",
+      "year": 2025,
+      "rating": 8.0,
+      "topSong": "Molotov"
+    },
+    {
+      "album": "Orion",
+      "artist": "Orion Sun",
+      "year": 2024,
+      "rating": 8.0,
+      "topSong": "Mary Jane"
+    },
+    {
+      "album": "Skin",
+      "artist": "Joy Crookes",
+      "year": 2021,
+      "rating": 7.8,
+      "topSong": "To Lose Someone"
+    },
+    {
+      "album": ".4:44",
+      "artist": "JAY-Z",
+      "year": 2017,
+      "rating": 7.6,
+      "topSong": "Marcy Me"
+    },
+    {
+      "album": "Her Loss",
+      "artist": "Drake",
+      "year": 2022,
+      "rating": 7.5,
+      "topSong": "Spin Bout U"
+    },
+    {
+      "album": "A Fine African Man",
+      "artist": "Knucks",
+      "year": 2025,
+      "rating": 7.5,
+      "topSong": "GOLDTOOH"
+    },
+    {
+      "album": "Vie ",
+      "artist": "Doja Cat",
+      "year": 2025,
+      "rating": 7.5,
+      "topSong": "Jealous Type"
+    },
+    {
+      "album": "GNX",
+      "artist": "Kendrick Lamar",
+      "year": 2024,
+      "rating": 7.5,
+      "topSong": "man at the garden"
+    },
+    {
+      "album": "IGOR",
+      "artist": "Tyler The Creator",
+      "year": 2019,
+      "rating": 7.5,
+      "topSong": "GONE, GONE/ THANK YOU"
+    },
+    {
+      "album": "Fake It Flowers",
+      "artist": "Beabadoobee",
+      "year": 2020,
+      "rating": 7.5,
+      "topSong": "Care"
+    },
+    {
+      "album": "When I Get Home",
+      "artist": "Solange",
+      "year": 2019,
+      "rating": 7.5,
+      "topSong": "Binz"
+    },
+    {
+      "album": "Jackman.",
+      "artist": "Jack Harlow",
+      "year": 2023,
+      "rating": 7.5,
+      "topSong": "Denver"
+    },
+    {
+      "album": "Melt My Eyez See Your Future",
+      "artist": "Denzel Curry",
+      "year": 2022,
+      "rating": 7.3,
+      "topSong": "The Ills"
+    },
+    {
+      "album": "Stranger On The Alps",
+      "artist": "Phoebe Bridgers",
+      "year": 2017,
+      "rating": 7.3,
+      "topSong": "Motion Sickness"
+    },
+    {
+      "album": "For All The Dogs (Scary Hours Edition)",
+      "artist": "Drake",
+      "year": 2023,
+      "rating": 7.3,
+      "topSong": "Stories About My Brother"
+    },
+    {
+      "album": "Gets Next To You",
+      "artist": "Al Green",
+      "year": 1971,
+      "rating": 7.3,
+      "topSong": "God Is Standing By"
+    },
+    {
+      "album": "Nostalgia",
+      "artist": "TRESOR",
+      "year": 2019,
+      "rating": 7.2,
+      "topSong": "Sondela"
+    },
+    {
+      "album": "Telefone",
+      "artist": "Noname",
+      "year": 2016,
+      "rating": 7.0,
+      "topSong": "Yesterday"
+    },
+    {
+      "album": "The off-season",
+      "artist": "J. Cole",
+      "year": 2021,
+      "rating": 7.0,
+      "topSong": "a m a r i"
+    },
+    {
+      "album": "The Forever Story (Extended Version)",
+      "artist": "JID",
+      "year": 2022,
+      "rating": 7.0,
+      "topSong": "Kody Blu 31"
+    },
+    {
+      "album": "Alpha Place",
+      "artist": "Knucks",
+      "year": 2022,
+      "rating": 7.0,
+      "topSong": "Nice & Good"
+    },
+    {
+      "album": "More",
+      "artist": "Grace Idowu",
+      "year": 2023,
+      "rating": 7.0,
+      "topSong": "Down"
+    },
+    {
+      "album": "Sometimes I Might Be Introvert",
+      "artist": "Little Simz",
+      "year": 2021,
+      "rating": 7.0,
+      "topSong": "Woman"
+    },
+    {
+      "album": "Alfredo 2",
+      "artist": "Freddie Gibbs, The Alchemist",
+      "year": 2025,
+      "rating": 7.0,
+      "topSong": "Ensalada"
+    },
+    {
+      "album": "TAKE CARE",
+      "artist": "BigXthaPlug",
+      "year": 2024,
+      "rating": 7.0,
+      "topSong": "Change Me"
+    },
+    {
+      "album": "Heavy Is The Head",
+      "artist": "Stormzy",
+      "year": 2019,
+      "rating": 7.0,
+      "topSong": "Don't Forget To Breathe"
+    },
+    {
+      "album": "Untitled (Rise)",
+      "artist": "SAULT",
+      "year": 2020,
+      "rating": 7.0,
+      "topSong": "Free"
+    },
+    {
+      "album": "JAMIE",
+      "artist": "Montell Fish",
+      "year": 2022,
+      "rating": 7.0,
+      "topSong": "Jamie"
+    },
+    {
+      "album": "Born  In The Wild",
+      "artist": "Tems",
+      "year": 2024,
+      "rating": 7.0,
+      "topSong": "Burning"
+    },
+    {
+      "album": "The Art of Loving",
+      "artist": "Olivia Dean",
+      "year": 2025,
+      "rating": 7.0,
+      "topSong": "Baby Steps"
+    },
+    {
+      "album": "NEHRUVIANDOOM (REDUX)",
+      "artist": "MF DOOM & Bishop Nehru",
+      "year": 2019,
+      "rating": 7.0,
+      "topSong": "Mean the Most - Edit"
+    },
+    {
+      "album": "KAIEN",
+      "artist": "Kaien Cruz",
+      "year": 2023,
+      "rating": 7.0,
+      "topSong": "I Lay"
+    },
+    {
+      "album": "Deadbeat",
+      "artist": "Tame Impala",
+      "year": 2025,
+      "rating": 7.0,
+      "topSong": "Dracula"
+    },
+    {
+      "album": "Blkswn",
+      "artist": "Smino",
+      "year": 2017,
+      "rating": 6.9,
+      "topSong": "Wild Irish Roses"
+    },
+    {
+      "album": "NRG 105",
+      "artist": "Knucks",
+      "year": 2019,
+      "rating": 6.9,
+      "topSong": "Wedding Rings"
+    },
+    {
+      "album": "Overly Dedicated",
+      "artist": "Kendrick Lamar",
+      "year": 2010,
+      "rating": 6.8,
+      "topSong": "She Needs Me (Remix)"
+    },
+    {
+      "album": "Soldier of Love ",
+      "artist": "Sade",
+      "year": 2010,
+      "rating": 6.8,
+      "topSong": "Babyfather"
+    },
+    {
+      "album": "Pinata",
+      "artist": "Freddie Gibbs, Madlib",
+      "year": 2014,
+      "rating": 6.7,
+      "topSong": "Shitsville"
+    },
+    {
+      "album": "The College Dropout",
+      "artist": "Kanye West",
+      "year": 2004,
+      "rating": 6.5,
+      "topSong": "Slow Jamz"
+    },
+    {
+      "album": "My Home ",
+      "artist": "Claudia Isaki",
+      "year": 2020,
+      "rating": 6.5,
+      "topSong": "Milk & Honey"
+    },
+    {
+      "album": "Strings And Bling",
+      "artist": "Nasty C",
+      "year": 2018,
+      "rating": 6.5,
+      "topSong": "Strings And Bling"
+    },
+    {
+      "album": "Pony",
+      "artist": "Rex Orange County",
+      "year": 2019,
+      "rating": 6.5,
+      "topSong": "Pluto Projector"
+    },
+    {
+      "album": "American Dream",
+      "artist": "21 Savage",
+      "year": 2024,
+      "rating": 6.5,
+      "topSong": "all of me"
+    },
+    {
+      "album": "moisturizer",
+      "artist": "Wet Leg",
+      "year": 2025,
+      "rating": 6.5,
+      "topSong": "u and me at home"
+    },
+    {
+      "album": "Zulu Man With Some Power",
+      "artist": "Nasty C",
+      "year": 2020,
+      "rating": 6.5,
+      "topSong": "They Don't"
+    },
+    {
+      "album": "From Me 2 U",
+      "artist": "Nemzzz",
+      "year": 2025,
+      "rating": 6.5,
+      "topSong": "MR DND"
+    },
+    {
+      "album": "perfect union",
+      "artist": "Sinmidele",
+      "year": 2024,
+      "rating": 6.5,
+      "topSong": "endless wind"
+    },
+    {
+      "album": "Charm",
+      "artist": "Clairo",
+      "year": 2024,
+      "rating": 6.5,
+      "topSong": "Sexy to Someone"
+    },
+    {
+      "album": "King Of The Mischievous South Vol.2",
+      "artist": "Denzel Curry",
+      "year": 2024,
+      "rating": 6.4,
+      "topSong": "WISHLIST"
+    },
+    {
+      "album": "MM…FOOD",
+      "artist": "MF DOOM",
+      "year": 2004,
+      "rating": 6.0,
+      "topSong": "Hoe Cakes"
+    },
+    {
+      "album": "channel ORANGE",
+      "artist": "Frank Ocean",
+      "year": 2012,
+      "rating": 6.0,
+      "topSong": "Pink Matter"
+    },
+    {
+      "album": "The House Is Burning",
+      "artist": "Isaiah Rashad",
+      "year": 2021,
+      "rating": 6.0,
+      "topSong": "RIP Young"
+    },
+    {
+      "album": "?",
+      "artist": "XXXTENTACION",
+      "year": 2018,
+      "rating": 6.0,
+      "topSong": "infinity (888)"
+    },
+    {
+      "album": "I Never Liked You",
+      "artist": "Future",
+      "year": 2022,
+      "rating": 6.0,
+      "topSong": "WAIT FOR U"
+    },
+    {
+      "album": "Big Fish Theory",
+      "artist": "Vince Staples",
+      "year": 2017,
+      "rating": 6.0,
+      "topSong": "Yeah Right"
+    },
+    {
+      "album": "The Trials",
+      "artist": "Girlthewoman",
+      "year": 2024,
+      "rating": 6.0,
+      "topSong": "Bypass"
+    },
+    {
+      "album": "…And Then Our Story Began",
+      "artist": "ShaunTheFlame",
+      "year": 2024,
+      "rating": 5.8,
+      "topSong": "The Distance Is Killing Me"
+    },
+    {
+      "album": "Diaspora Dance Music",
+      "artist": "Strandz",
+      "year": 2025,
+      "rating": 5.5,
+      "topSong": "Ms.Tery"
+    },
+    {
+      "album": "Dark Times ",
+      "artist": "Vince Staples",
+      "year": 2024,
+      "rating": 5.0,
+      "topSong": "Black&Blue"
+    },
+    {
+      "album": "Showbiz!",
+      "artist": "MIKE",
+      "year": 2025,
+      "rating": 5.0,
+      "topSong": "man in the mirror"
+    },
+    {
+      "album": "with all due respect",
+      "artist": "kwn",
+      "year": 2025,
+      "rating": 4.0,
+      "topSong": "back of the club"
+    },
+    {
+      "album": "Floor Seats",
+      "artist": "A$ap Ferg",
+      "year": 2019,
+      "rating": 3.0,
+      "topSong": "Dreams, Fairytales, Fantasies"
+    }
+  ],
+  "2026": [
+    {
+      "album": "Mangaliso",
+      "artist": "Bongeziwe Mabandla",
+      "year": 2017,
+      "rating": 7.5,
+      "topSong": "Ndibuyile"
+    },
+    {
+      "album": "Piss In The Wind",
+      "artist": "Joji",
+      "year": 2026,
+      "rating": 6.9,
+      "topSong": "Last of A Dying Breed"
+    },
+    {
+      "album": "Better Dayz",
+      "artist": "2Pac",
+      "year": 2002,
+      "rating": 9,
+      "topSong": "Thugz Mansion"
+    },
+    {
+      "album": "What's The 411?",
+      "artist": "Mary J Blige",
+      "year": 1992,
+      "rating": 8,
+      "topSong": "Reminisce"
+    },
+    {
+      "album": "Parachutes",
+      "artist": "Coldplay",
+      "year": 2000,
+      "rating": 7.7,
+      "topSong": "Yellow"
+    },
+    {
+      "album": "The Fall-off",
+      "artist": "J.Cole",
+      "year": 2026,
+      "rating": 9,
+      "topSong": "The Let Out"
+    },
+    {
+      "album": "DeBÍ TiRAR MáS FOToS",
+      "artist": "Bad Bunny",
+      "year": 2025,
+      "rating": 7.8,
+      "topSong": "BAILE INoLVIDABLE"
+    },
+    {
+      "album": "Don't Be Dumb",
+      "artist": "A$AP Rocky",
+      "year": 2026,
+      "rating": 7.5,
+      "topSong": ""
+    },
+    {
+      "album": "It's About Time",
+      "artist": "SWV",
+      "year": 1992,
+      "rating": 7,
+      "topSong": "Right Here"
+    },
+    {
+      "album": "Icon",
+      "artist": "Brent Faiyaz",
+      "year": 2026,
+      "rating": 7.73,
+      "topSong": "wrong faces."
+    },
+    {
+      "album": "Scorpion",
+      "artist": "Drake",
+      "year": 2018,
+      "rating": 7.5,
+      "topSong": "Summer Games"
+    },
+    {
+      "album": "Ca$ino",
+      "artist": "Baby Keem",
+      "year": 2026,
+      "rating": 8.3,
+      "topSong": "Dramatic Girl"
+    },
+    {
+      "album": "Beatopia",
+      "artist": "Beabadoobee",
+      "year": 2022,
+      "rating": 7.35,
+      "topSong": "Ripples"
+    },
+    {
+      "album": "Mr. Morale & The Big Steppers",
+      "artist": "Kendrick Lamar",
+      "year": 2022,
+      "rating": 7.85,
+      "topSong": "Mirror"
+    },
+    {
+      "album": "Submarine",
+      "artist": "The Marias",
+      "year": 2024,
+      "rating": 7.2,
+      "topSong": "No One Noticed"
+    },
+    {
+      "album": "The Romantic",
+      "artist": "Bruno Mars",
+      "year": 2026,
+      "rating": 8.3,
+      "topSong": "I Just Might"
+    },
+    {
+      "album": "CTV3: Cool Tape Vol. 3",
+      "artist": "Jaden",
+      "year": 2020,
+      "rating": 7,
+      "topSong": "Circa 2015"
+    },
+    {
+      "album": "Fancy That",
+      "artist": "PinkPantheress",
+      "year": 2025,
+      "rating": 7.2,
+      "topSong": "Stateside"
+    },
+    {
+      "album": "OCTANE",
+      "artist": "Don Toliver",
+      "year": 2026,
+      "rating": 7.7,
+      "topSong": "Gemstone"
+    },
+    {
+      "album": "Milk & Honey",
+      "artist": "Crowder",
+      "year": 2021,
+      "rating": 6.7,
+      "topSong": "Good God Almighty"
+    },
+    {
+      "album": "Nothing Was The Same (Deluxe)",
+      "artist": "Drake",
+      "year": 2013,
+      "rating": 7.6,
+      "topSong": "Hold On, We're Going Home"
+    },
+    {
+      "album": "If You're Reading This It's Too Late",
+      "artist": "Drake",
+      "year": 2015,
+      "rating": 7,
+      "topSong": "6PM in New York"
+    },
+    {
+      "album": "INDUSTRY MACHINE",
+      "artist": "ODUMODUBLVCK",
+      "year": 2025,
+      "rating": 6.4,
+      "topSong": "INDUSTRY MACHINE"
+    },
+    {
+      "album": "Monica",
+      "artist": "Jack Harlow",
+      "year": 2026,
+      "rating": 7,
+      "topSong": "All of My Friends"
+    },
+    {
+      "album": "Fake It Flowers",
+      "artist": "Beabadoobee",
+      "year": 2020,
+      "rating": 6.9,
+      "topSong": "Care"
+    },
+    {
+      "album": "Man On The Moon III: The Chosen",
+      "artist": "Kid Cudi",
+      "year": 2020,
+      "rating": 6.9,
+      "topSong": "The Void"
+    },
+    {
+      "album": "BULLY",
+      "artist": "Kanye West",
+      "year": 2026,
+      "rating": 7.4,
+      "topSong": "ALL THE LOVE"
+    },
+    {
+      "album": "Vince Staples",
+      "artist": "Vince Staples",
+      "year": 2021,
+      "rating": 6.7,
+      "topSong": "ARE YOU WITH THAT"
+    },
+    {
+      "album": "The Sun's Tirade",
+      "artist": "Isaiah Rashad",
+      "year": 2016,
+      "rating": 6.75,
+      "topSong": "Silkk da Shocka"
+    },
+    {
+      "album": "Black On Both Sides",
+      "artist": "Mos Def",
+      "year": 1999,
+      "rating": 6.9,
+      "topSong": "Love"
+    },
+    {
+      "album": "CINEMA",
+      "artist": "The Marias",
+      "year": 2021,
+      "rating": 7,
+      "topSong": "Calling U Back"
+    },
+    {
+      "album": "Rodeo",
+      "artist": "Travis Scott",
+      "year": 2015,
+      "rating": 6.2,
+      "topSong": "90210"
+    },
+    {
+      "album": "The Life of a Showgirl",
+      "artist": "Taylor Swift",
+      "year": 2025,
+      "rating": 6.5,
+      "topSong": "The Fate of Ophelia"
+    },
+    {
+      "album": "AUSTIN",
+      "artist": "Post Malone",
+      "year": 2023,
+      "rating": 6.7,
+      "topSong": "Too Cool To Die"
+    },
+    {
+      "album": "Yeezus",
+      "artist": "Kanye West",
+      "year": 2013,
+      "rating": 3.75,
+      "topSong": "Bound 2"
+    },
+    {
+      "album": "IT'S BEEN AWFUL",
+      "artist": "Isaiah Rashad",
+      "year": 2026,
+      "rating": 6.8,
+      "topSong": "NUTHIN 2 HIDE"
+    },
+    {
+      "album": "Tana Talk 4",
+      "artist": "Benny The Butcher",
+      "year": 2022,
+      "rating": 6.4,
+      "topSong": "Johnny P's Caddy"
+    },
+    {
+      "album": "More Life",
+      "artist": "Drake",
+      "year": 2017,
+      "rating": 6.6,
+      "topSong": "Get It Together"
+    },
+    {
+      "album": "$oul $old $eparately",
+      "artist": "Freddie Gibbs",
+      "year": 2022,
+      "rating": 7.2,
+      "topSong": "Lobster Omelette"
+    },
+    {
+      "album": "Bandana",
+      "artist": "Freddie Gibbs x Madlib",
+      "year": 2019,
+      "rating": 6.9,
+      "topSong": "Palmolive"
+    },
+    {
+      "album": "Crossroads",
+      "artist": "Pozer",
+      "year": 2026,
+      "rating": 6.65,
+      "topSong": "100 Miles"
+    },
+    {
+      "album": "ICEMAN",
+      "artist": "Drake",
+      "year": 2026,
+      "rating": 7.5,
+      "topSong": "Make Them Pay"
+    },
+    {
+      "album": "The Beginning",
+      "artist": "Black Eyed Peas",
+      "year": 2010,
+      "rating": 5,
+      "topSong": "Just Can't Get Enough"
+    },
+    {
+      "album": "Lost In America - EP",
+      "artist": "Lo Village",
+      "year": 2021,
+      "rating": 7,
+      "topSong": "Out The Window"
+    },
+    {
+      "album": "The Good The Bad The Dollar Menu",
+      "artist": "Ray Vaughn",
+      "year": 2025,
+      "rating": 6.8,
+      "topSong": "JANKY moral COMPASS"
+    },
+    {
+      "album": "Detour",
+      "artist": "Samara Cyn",
+      "year": 2026,
+      "rating": 6.7,
+      "topSong": "Nomad"
+    },
+    {
+      "album": "STELLA & STEVE",
+      "artist": "BENEE",
+      "year": 2019,
+      "rating": 6.55,
+      "topSong": "Drifting"
+    },
+    {
+      "album": "The New Abnormal",
+      "artist": "The Strokes",
+      "year": 2020,
+      "rating": 6.7,
+      "topSong": "The Adults Are Talking"
+    },
+    {
+      "album": "Ndigubani",
+      "artist": "Bongeziwe Mabandla",
+      "year": 2026,
+      "rating": 6.7,
+      "topSong": "Mpendulo"
+    },
+    {
+      "album": "Cry Baby",
+      "artist": "Vince Staples",
+      "year": 2026,
+      "rating": 6.7,
+      "topSong": "Go! Go! Gorilla"
+    },
+    {
+      "album": "Voulez-Vous",
+      "artist": "ABBA",
+      "year": 1979,
+      "rating": 8.4,
+      "topSong": "Chiquitita"
+    },
+    {
+      "album": "PSYCHODRAMA",
+      "artist": "Dave",
+      "year": 2019,
+      "rating": 7.2,
+      "topSong": "Voices"
+    },
+    {
+      "album": "Happier Than Ever",
+      "artist": "Billie Eilish",
+      "year": 2021,
+      "rating": 6.9,
+      "topSong": "Getting Older"
+    },
+    {
+      "album": "HIT ME HARD AND SOFT",
+      "artist": "Billie Eilish",
+      "year": 2024,
+      "rating": 7.4,
+      "topSong": "BIRDS OF A FEATHER"
+    },
+    {
+      "album": "- TRAGEDY +",
+      "artist": "$NOT",
+      "year": 2020,
+      "rating": 6.3,
+      "topSong": "GOSHA"
+    },
+    {
+      "album": "Beautiful Havoc",
+      "artist": "$NOT",
+      "year": 2020,
+      "rating": 6.6,
+      "topSong": "Life"
+    },
+    {
+      "album": "Immunity",
+      "artist": "Clairo",
+      "year": 2019,
+      "rating": 7.2,
+      "topSong": "Impossible"
+    },
+    {
+      "album": "the defiance of a sad girl",
+      "artist": "shiv",
+      "year": 2024,
+      "rating": 6.8,
+      "topSong": "cherry pie"
+    },
+    {
+      "album": "Loveland",
+      "artist": "Suki Waterhouse",
+      "year": 2026,
+      "rating": 7,
+      "topSong": "Seasons"
+    },
+    {
+      "album": "Melophobia",
+      "artist": "Cage The Elephant",
+      "year": 2013,
+      "rating": 7,
+      "topSong": "Cigarette Daydreams"
+    },
+    {
+      "album": "Pet Sounds",
+      "artist": "The Beach Boys",
+      "year": 1966,
+      "rating": 6.4,
+      "topSong": "God Only Knows"
+    },
+    {
+      "album": "An Evening With Silk Sonic",
+      "artist": "Bruno Mars, Anderson .Paak, Silk Sonic",
+      "year": 2021,
+      "rating": 8,
+      "topSong": "Put On A Smile"
+    },
+    {
+      "album": "Drunk",
+      "artist": "Thundercat",
+      "year": 2017,
+      "rating": 6.65,
+      "topSong": "Them Changes"
+    },
+    {
+      "album": "Tana Talk 3",
+      "artist": "Benny The Butcher",
+      "year": 2018,
+      "rating": 6,
+      "topSong": "Who Are You"
+    },
+    {
+      "album": "Relationship In My Own Words",
+      "artist": "Melanie Rutherford",
+      "year": 2007,
+      "rating": 7.3,
+      "topSong": "Love Thanks"
+    },
+    {
+      "album": "Samurai",
+      "artist": "Lupe Fiasco",
+      "year": 2024,
+      "rating": 6.6,
+      "topSong": "Samurai"
+    },
+    {
+      "album": "MAID OF HONOUR",
+      "artist": "Drake",
+      "year": 2026,
+      "rating": 6.3,
+      "topSong": "True Bestie"
+    },
+    {
+      "album": "Kiss The Sun",
+      "artist": "Asal",
+      "year": 2026,
+      "rating": 6.8,
+      "topSong": "tolerance"
+    },
+    {
+      "album": "Radical Optimism",
+      "artist": "Dua Lipa",
+      "year": 2024,
+      "rating": 6.6,
+      "topSong": "Falling Forever"
+    },
+    {
+      "album": "Goodbye & Good Ridance",
+      "artist": "Juice WRLD",
+      "year": 2018,
+      "rating": 6.6,
+      "topSong": "Black & White"
+    },
+    {
+      "album": "Future Nostalgia",
+      "artist": "Dua Lipa",
+      "year": 2020,
+      "rating": 8.2,
+      "topSong": "Physical"
+    },
+    {
+      "album": "e.t.d.s. A Mixtape By .idk.",
+      "artist": "IDK",
+      "year": 2026,
+      "rating": 7.2,
+      "topSong": "Halo"
+    },
+    {
+      "album": "Alone At Prom",
+      "artist": "Tory Lanez",
+      "year": 2021,
+      "rating": 8.4,
+      "topSong": "Lavender Sunflower"
+    },
+    {
+      "album": "Isolation",
+      "artist": "Kali Uchis",
+      "year": 2018,
+      "rating": 6.9,
+      "topSong": "In My Dreams"
+    },
+    {
+      "album": "Legends Never Die",
+      "artist": "Juice WRLD",
+      "year": 2020,
+      "rating": 6.4,
+      "topSong": "Life’s A Mess"
+    },
+    {
+      "album": "Visions Of A Life",
+      "artist": "Wolf Alice",
+      "year": 2017,
+      "rating": 6.5,
+      "topSong": "Don’t Delete The Kisses"
+    },
+    {
+      "album": "Thats What The All Say",
+      "artist": "Jack Harlow",
+      "year": 2020,
+      "rating": 6.3,
+      "topSong": "Keep It Light"
+    },
+    {
+      "album": "Clin D’oeli",
+      "artist": "Jazz Liberators",
+      "year": 2008,
+      "rating": 6.6,
+      "topSong": "Speak The Language"
+    },
+    {
+      "album": "From The Pyre",
+      "artist": "The Last Dinner Party",
+      "year": 2025,
+      "rating": 7.1,
+      "topSong": "Rifle"
+    },
+    {
+      "album": "50 ballerinas",
+      "artist": "jigitz",
+      "year": 2026,
+      "rating": 7,
+      "topSong": "seeing stars"
+    },
+    {
+      "album": "Watch The Throne",
+      "artist": "JAY-Z, Kanye West",
+      "year": 2011,
+      "rating": 7.6,
+      "topSong": "Lift Off"
+    },
+    {
+      "album": "VULTURES 1",
+      "artist": "¥$, Kanye West, Ty Dolla $ign",
+      "year": 2024,
+      "rating": 6.75,
+      "topSong": "BACK TO ME"
+    },
+    {
+      "album": "Pylon",
+      "artist": "Beabadoobee",
+      "year": 2026,
+      "rating": 6.8,
+      "topSong": "Sun Has Set"
+    },
+    {
+      "album": "MAGLERA TAPES",
+      "artist": "Maglera Doe Boy, ONDELIVE",
+      "year": 2024,
+      "rating": 6.9,
+      "topSong": "Envy"
+    },
+    {
+      "album": "The Hanging Gardens Of Beatenberg",
+      "artist": "Beatenberg",
+      "year": 2014,
+      "rating": 7,
+      "topSong": "Rafael"
+    },
+    {
+      "album": "We Go Again (EP)",
+      "artist": "ENNY",
+      "year": 2023,
+      "rating": 7.2,
+      "topSong": "Take It Slow"
+    },
+    {
+      "album": "ii",
+      "artist": "Denzel Curry x Kenny Beats",
+      "year": 2026,
+      "rating": 7.1,
+      "topSong": "COLD NIGHT IN HELL"
+    },
+    {
+      "album": "MIDNIGHT IN DIPKLOOF ZONE 2",
+      "artist": "Tman Xpress, Mellow & Sleazy",
+      "year": 2026,
+      "rating": 7.2,
+      "topSong": "Remember"
+    },
+    {
+      "album": "Dream Fatigue",
+      "artist": "Rex Orange County",
+      "year": 2026,
+      "rating": 7.1,
+      "topSong": "Penelope"
+    },
+    {
+      "album": "Sweet Action II",
+      "artist": "Jack Harlow",
+      "year": 2026,
+      "rating": 6.5,
+      "topSong": "Too Soon"
+    },
+    {
+      "album": "The Warm Up",
+      "artist": "J. Cole",
+      "year": 2000,
+      "rating": 8,
+      "topSong": "Dreams"
+    },
+    {
+      "album": "thank u, next",
+      "artist": "Ariana Grande",
+      "year": 2019,
+      "rating": 6.5,
+      "topSong": "ghostin"
+    },
+    {
+      "album": "Black Reign",
+      "artist": "Queen Latifah",
+      "year": 1993,
+      "rating": 7,
+      "topSong": "U.N.I.T.Y"
+    },
+    {
+      "album": "Heavy Is The Crown",
+      "artist": "Anderson .Paak x Cordae",
+      "year": 2026,
+      "rating": 6.4,
+      "topSong": "Helpless"
+    },
+    {
+      "album": "The Diary of Alicia Keys",
+      "artist": "Alicia Keys",
+      "year": 2003,
+      "rating": 7,
+      "topSong": "You Don’t Know My Name"
+    },
+    {
+      "album": "I Was Never Alone",
+      "artist": "Booshle G.",
+      "year": 2026,
+      "rating": 6.8,
+      "topSong": "Take Me Home"
+    },
+    {
+      "album": "BETTER OVER TIME",
+      "artist": "BigXthaPlug",
+      "year": 2026,
+      "rating": 6.95,
+      "topSong": "LITE (remix)"
+    },
+    {
+      "album": "Lucid",
+      "artist": "Raveena",
+      "year": 2019,
+      "rating": 6.83,
+      "topSong": "Nectar"
+    },
+    {
+      "album": "After Hours",
+      "artist": "The Weeknd",
+      "year": 2020,
+      "rating": 8.5,
+      "topSong": "Scared To Live"
+    },
+    {
+      "album": "HEARTS SOLD SEPARATELY",
+      "artist": "Mariah the Scientist",
+      "year": 2025,
+      "rating": 7.7,
+      "topSong": "Sacrifice"
+    },
+    {
+      "album": "Lustropolis",
+      "artist": "Odeal",
+      "year": 2024,
+      "rating": 7.77,
+      "topSong": "You’re Stuck"
+    },
+    {
+      "album": "GMFU",
+      "artist": "Offset",
+      "year": 2026,
+      "rating": 5.9,
+      "topSong": "One Way Flight"
+    },
+    {
+      "album": "The Infamous",
+      "artist": "Mobb Deep",
+      "year": 1995,
+      "rating": 8,
+      "topSong": "Give Up The Goods"
+    },
+    {
+      "album": "Hell On Earth",
+      "artist": "Mobb Deep",
+      "year": 1996,
+      "rating": 7,
+      "topSong": "G.O.D., Pt. III"
+    },
+    {
+      "album": "Murda Muzik",
+      "artist": "Mobb Deep",
+      "year": 1999,
+      "rating": 6.4,
+      "topSong": "Streets Raised Me"
+    },
+    {
+      "album": "To The Faithful Departed",
+      "artist": "The Cranberries",
+      "year": 1996,
+      "rating": 6.9,
+      "topSong": "Hollywood"
+    },
+    {
+      "album": "Ooooooohhh… On The TLC Tip",
+      "artist": "TLC",
+      "year": 1992,
+      "rating": 8,
+      "topSong": "What About Your Friends"
+    },
+    {
+      "album": "Thank Me Later (Int’l Version)",
+      "artist": "Drake",
+      "year": 2010,
+      "rating": 7.2,
+      "topSong": "Find Your Love"
+    },
+    {
+      "album": "HEELMATIC",
+      "artist": "Westside Gunn",
+      "year": 2026,
+      "rating": 6.85,
+      "topSong": "DON PISTOLA"
+    },
+    {
+      "album": "OTIS",
+      "artist": "Conway the Machine",
+      "year": 2026,
+      "rating": 6.4,
+      "topSong": "Sarah!"
+    },
+    {
+      "album": "SOUR",
+      "artist": "Olivia Rodrigo",
+      "year": 2021,
+      "rating": 7.7,
+      "topSong": "Happier"
+    }
+  ]
+}
