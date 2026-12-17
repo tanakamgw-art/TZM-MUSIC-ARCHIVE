@@ -1,35 +1,21 @@
 TZM MUSIC ARCHIVE — UPDATE PACKAGE
 
-This is a replacement app.js for the existing website. It does not delete or replace
-albums.json, index.html, style.css, or your repository.
+UPLOAD THESE TWO FILES TO THE ROOT OF YOUR EXISTING GITHUB REPOSITORY:
+1. app.js (replace the existing file)
+2. vercel.json (add this new file)
 
-WHAT THIS UPDATE DOES
-- Changes The Fall-off — J.Cole to 9.3/10 in the website's loaded data.
-- Because ranking views sort by rating, it moves to #1 in the 2026 and All Time views.
-- Removes the iTunes artwork lookup.
-- Looks up a matching MusicBrainz release group and then its front cover in the
-  Cover Art Archive. It only accepts an exact normalised album-title and artist match.
-- Caches artwork lookups in the visitor's browser.
-- Adds Spotify and YouTube Music search links on each album card.
+Do not delete or replace albums.json, index.html, or style.css.
+Commit the changes. Vercel should redeploy automatically.
 
-IMPORTANT LIMITATIONS
-- This is an artwork discovery system, not a completed human-verified audit of all
-  198 album covers. Some albums may have no verified Cover Art Archive image.
-- MusicBrainz/Cover Art Archive lookups are rate-limited in the browser to avoid
-  sending a burst of requests. Covers will populate progressively.
-- Spotify's Web API requires authorised access for metadata searches; this package
-  does not scrape Spotify or copy its artwork without the required API setup.
-- Comments are still browser-local, as in the existing prototype. They are not shared
-  between visitors. A real shared comments system and admin login require a backend.
-- The 9.3 change is applied by app.js at runtime. The underlying albums.json remains
-  unchanged in this first safe update. A later data-file update can make 9.3 permanent
-  in the source JSON once repository write access or a controlled upload is available.
+RATING CORRECTIONS
+- Piñata — Freddie Gibbs, Madlib: 7.6/10 (2025)
+- The Fall-off — J. Cole: 9.0/10 (2026)
+The corrections are applied to the loaded records, so score-based rankings and year lists use the corrected scores.
 
-HOW TO APPLY
-1. Keep all existing repository files.
-2. Replace ONLY app.js with the app.js in this package.
-3. Commit the change to the main branch.
-4. Vercel should redeploy automatically if its GitHub integration is still connected.
-5. Check the 2026 ranking and All Time ranking after deployment.
+ARTWORK
+The app searches MusicBrainz release groups and the Cover Art Archive. It requires an exact normalized album title and artist match, and uses approved front-cover art. Uncertain matches remain placeholders rather than showing a potentially incorrect cover. Requests are serialised at roughly one per second and cached in the visitor's browser.
+This is an improvement, not a completed manual audit of all 198 covers. A reliable full audit still needs to inspect each result. A server-side artwork manifest/proxy is the next step for better shared caching and rate-limit control.
 
-Do not delete the existing repository or project.
+SECURITY / COMMENTS
+vercel.json adds browser security response headers. If you add other external scripts, services, fonts, or analytics later, the Content-Security-Policy will need review.
+Comments remain local to each visitor's browser; they are not shared publicly. Shared comments require a database, authentication/moderation decisions, and spam protection.
