@@ -1,7 +1,8 @@
 let DB = {};
 let rankingView = "2025", yearView = "2025";
+let verifiedArtwork = {};
 const $ = s => document.querySelector(s);
-const ART_CACHE_KEY = "tzm-artwork-cache-v2";
+const ART_CACHE_KEY = "tzm-artwork-cache-v3";
 let artCache = {};
 try {
   const saved = JSON.parse(localStorage.getItem(ART_CACHE_KEY) || "{}");
@@ -24,12 +25,12 @@ function safe(s) {
   return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 }
 function normal(s) {
-  return String(s || "").toLowerCase().normalize("NFKD").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  return String(s || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 }
 function scoreText(n) { return Number(n).toFixed(2).replace(/0+$/, "").replace(/\.$/, ""); }
 function albumKey(a) { return normal(a.album) + "|" + normal(a.artist) + "|" + a.year; }
 
-/* Apply approved corrections to the loaded source records. Every view uses DB. */
+/* Apply requested score corrections to the loaded source records. */
 function applyRequestedRatingUpdates() {
   const p = (DB["2025"] || []).filter(a => normal(a.album) === "pinata" && normal(a.artist).includes("freddie gibbs"));
   if (p.length === 1) p[0].rating = 7.6;
@@ -39,8 +40,24 @@ function applyRequestedRatingUpdates() {
   else console.warn("The Fall-off update skipped: expected one matching record.");
 }
 
-/* Exact title + artist matching; uncertain matches deliberately remain placeholders. */
+/* Use a manually verified Spotify CDN image first. Otherwise request a strict
+   title/artist match from the same-origin Vercel artwork endpoint. MusicBrainz
+   remains the final fallback for records not found in Deezer's public catalogue. */
 async function findCover(a) {
+  const key = albumKey(a);
+  if (verifiedArtwork[key]) return verifiedArtwork[key];
+
+  try {
+    const params = new URLSearchParams({album: a.album, artist: a.artist});
+    const response = await fetch("/api/artwork?" + params.toString(), {credentials:"same-origin"});
+    if (response.ok) {
+      const result = await response.json();
+      if (result && result.url) return result.url;
+    }
+  } catch (e) {
+    console.warn("Primary artwork catalogue unavailable for", a.album, e);
+  }
+
   const title = String(a.album || "").replace(/["\\]/g, " ").trim();
   const artist = String(a.artist || "").replace(/["\\]/g, " ").trim();
   const q = `releasegroup:"${title}" AND artist:"${artist}"`;
@@ -77,7 +94,10 @@ function setArtwork(el, url, a) {
 }
 function art(a, el) {
   if (!el) return;
-  const key = albumKey(a), item = artCache[key];
+  const key = albumKey(a);
+  const direct = verifiedArtwork[key];
+  if (direct) { setArtwork(el, direct, a); return; }
+  const item = artCache[key];
   if (item?.url) { setArtwork(el, item.url, a); return; }
   if (item?.missing && Date.now() - item.checkedAt < 7*86400000) { el.textContent = "No verified cover found"; return; }
   el.textContent = "Finding verified artwork…";
@@ -100,7 +120,7 @@ async function runArtQueue() {
       console.warn("Artwork lookup issue:",a.album,e);
       if (document.contains(el)) el.textContent = "Artwork lookup unavailable";
     }
-    // MusicBrainz requires no more than one API request per second.
+    // Keep MusicBrainz requests within its published one-request-per-second limit.
     await sleep(1100);
   }
   artBusy = false;
@@ -176,10 +196,13 @@ $("#yearPost").onclick=()=>post("year");
 $(".menu").onclick=()=>document.querySelector("nav").classList.toggle("open");
 document.querySelectorAll("nav a").forEach(a=>a.onclick=()=>document.querySelector("nav").classList.remove("open"));
 
-fetch("albums.json",{credentials:"same-origin"})
-.then(r=>{if(!r.ok)throw new Error("Could not load albums.json");return r.json();})
-.then(d=>{
+Promise.all([
+  fetch("albums.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw new Error("Could not load albums.json");return r.json();}),
+  fetch("artwork.json",{credentials:"same-origin"}).then(r=>r.ok?r.json():{})
+])
+.then(([d,art])=>{
   if(!d||!Array.isArray(d["2025"])||!Array.isArray(d["2026"]))throw new Error("Album data format is invalid");
-  DB=d;applyRequestedRatingUpdates();init();
+  DB=d; verifiedArtwork=(art && typeof art==="object" && !Array.isArray(art))?art:{};
+  applyRequestedRatingUpdates();init();
 })
 .catch(e=>{console.error(e);const grid=$("#rankingGrid");if(grid)grid.textContent="The album list could not be loaded. Please refresh the page.";});
