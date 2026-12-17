@@ -47,36 +47,16 @@ async function findCover(a) {
   const key = albumKey(a);
   if (verifiedArtwork[key]) return verifiedArtwork[key];
 
-  try {
-    const params = new URLSearchParams({album: a.album, artist: a.artist});
-    const response = await fetch("/api/artwork?" + params.toString(), {credentials:"same-origin"});
-    if (response.ok) {
-      const result = await response.json();
-      if (result && result.url) return result.url;
-    }
-  } catch (e) {
-    console.warn("Primary artwork catalogue unavailable for", a.album, e);
-  }
-
-  const title = String(a.album || "").replace(/["\\]/g, " ").trim();
-  const artist = String(a.artist || "").replace(/["\\]/g, " ").trim();
-  const q = `releasegroup:"${title}" AND artist:"${artist}"`;
-  const url = "https://musicbrainz.org/ws/2/release-group/?fmt=json&limit=8&query=" + encodeURIComponent(q);
-  const res = await fetch(url, {headers:{"Accept":"application/json"}});
-  if (!res.ok) throw new Error("MusicBrainz " + res.status);
-  const groups = (await res.json())["release-groups"] || [];
-  const wanted = normal(a.album), artistWords = normal(a.artist).split(" ").filter(Boolean);
-  const match = groups.find(g => {
-    const credits = normal((g["artist-credit"] || []).map(x => typeof x === "string" ? x : (x.name || x.artist?.name || "")).join(" "));
-    return normal(g.title) === wanted && artistWords.length && artistWords.every(w => credits.includes(w)) && g.id;
-  });
-  if (!match) return null;
-  const cover = await fetch(`https://coverartarchive.org/release-group/${match.id}`, {headers:{"Accept":"application/json"}});
-  if (cover.status === 404) return null;
-  if (!cover.ok) throw new Error("Cover Art Archive " + cover.status);
-  const data = await cover.json();
-  const front = (data.images || []).find(x => x.front && x.approved === true);
-  return front?.thumbnails?.["500"] || front?.image || null;
+  // All catalogue lookups happen server-side. The Vercel function checks
+  // Deezer first, then MusicBrainz/Cover Art Archive with a proper User-Agent.
+  const params = new URLSearchParams({album: a.album, artist: a.artist});
+  const response = await fetch("/api/artwork?" + params.toString(), {credentials:"same-origin"});
+  if (response.status === 404) return null;
+  if (!response.ok) throw new Error("Artwork service " + response.status);
+  const result = await response.json();
+  return result && typeof result.url === "string" && result.url.startsWith("https://")
+    ? result.url
+    : null;
 }
 function saveArtCache() {
   try {

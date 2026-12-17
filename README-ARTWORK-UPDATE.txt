@@ -1,26 +1,31 @@
-TZM MUSIC ARCHIVE — ARTWORK UPDATE
+TZM MUSIC ARCHIVE — ARTWORK + FULL-COVER DISPLAY FIX
 
-Files in this package:
-- app.js (replacement)
-- artwork.json (verified Spotify artwork URL overrides)
-- api/artwork.js (Vercel serverless exact-match artwork lookup)
-- vercel.json (security headers)
+This update addresses the cropped album covers and improves the automatic artwork search for the remaining album records.
 
-IMPORTANT:
-1. Keep albums.json, index.html, style.css and all other existing site files.
-2. Replace the root app.js with this app.js.
-3. Add artwork.json to the repository root.
-4. Create an api folder in the repository root and add api/artwork.js inside it.
-5. Replace vercel.json with this version.
-6. Commit the changes and let Vercel redeploy.
+FILES:
+- app.js (retain existing app behaviour)
+- artwork.json (existing manually checked Spotify CDN artwork links)
+- api/artwork.js (improved server-side artwork resolver)
+- artwork-style-fix.css (append these rules to the END of your existing style.css)
+- vercel.json (existing security headers)
 
-Artwork matching:
-- The artwork.json entries are direct Spotify CDN image URLs manually checked against Spotify album pages.
-- Other records try Deezer's public album catalogue through /api/artwork. The function only accepts an exact normalized album-title AND artist match; it will not use a vaguely similar result.
-- If Deezer has no exact match, the existing MusicBrainz / Cover Art Archive lookup remains the fallback.
-- No cover is fabricated or guessed. Some less widely distributed releases may still show an unavailable placeholder if no exact official catalogue match exists.
-- First page load can take time while the browser resolves uncached artwork. The browser stores successful and missing results locally.
+UPLOAD:
+1. Replace root app.js with the app.js in this package.
+2. Keep artwork.json in the repository root (replace it with this package's version).
+3. Put api/artwork.js inside the repository's api folder.
+4. Open your existing style.css and paste the full contents of artwork-style-fix.css at the VERY END. Do not delete the rest of style.css.
+5. Keep vercel.json as supplied in the earlier update (this package includes it).
+6. Do not replace albums.json, index.html, or any other existing content.
+7. Commit and allow Vercel to redeploy.
 
-The 2025/2026 album database is not replaced. Piñata remains 7.6/10 and The Fall-off remains 9.0/10 through the existing runtime correction.
+COVER CROPPING:
+The old CSS used object-fit: cover and gave the #1 podium image a 16:9 frame. The new override changes the artwork frame to a square and uses object-fit: contain, so the full cover is visible.
 
-This is an artwork-resolution update, not a claim that every one of the 198 covers has already been manually inspected. The static Spotify list currently contains the entries in artwork.json; the strict catalogue lookup is intended to fill the remaining records without substituting unrelated covers.
+ARTWORK MATCHING:
+The resolver now checks Deezer for an exact normalized album title and artist-credit match. If no match exists, it checks MusicBrainz and only accepts an exact release-group title, matching artist credit, and an approved front cover from Cover Art Archive. It returns no image rather than an unrelated guess.
+The existing 14 Spotify URLs remain in artwork.json. The other albums are resolved as the cards load; successful results are cached by Vercel for 30 days. Some obscure, regional or very new releases may still have no public catalogue match and will remain placeholders.
+
+NOTES:
+- The app will query artwork lazily as albums are displayed.
+- Do not upload this as a replacement for the whole repository.
+- This is not a claim that all 198 entries have already been manually inspected.
